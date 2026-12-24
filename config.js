@@ -5,6 +5,8 @@ window.APP_CONFIG = {
   APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzTyp0NFa1SbLwz_fSdT4-XnjBzO9A5npU2dApcTuYHIIpxskJ97TYLcTgFTyr2-yiC/exec",
   SHEET_NAME: "ETS2026_Part 6_Tests 1-5_16Qs",
   CONFIG_KEY: "ets2026_part6_unlocked_tests",
+  GRADING_CONFIG_KEY: "ets2026_part6_grading_modes",
+  DEFAULT_GRADING_MODE: "right_wrong_only",
   SYNC_URL_STORAGE_KEY: "toeic_part6_practice_apps_script_url",
   TOTAL_QUESTIONS: 16,
   TOTAL_QUESTIONS_PER_TEST: 16,
